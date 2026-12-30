@@ -1,5 +1,4 @@
-# Excluir informe en Word/PDF y copias de respaldo locales
-*.pdf
+# Excluir informe editable en Word y copias de respaldo locales
 *.docx
 ~$*.docx
 _backup_*/

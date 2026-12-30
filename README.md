@@ -39,6 +39,7 @@ Proyecto final desarrollado para la cátedra **Elementos de Aprendizaje de Máqu
 ## Estructura del repositorio
 
 - `analisis_cisa_kev.ipynb` — Notebook autocontenido con auditoría de calidad, limpieza, ingeniería de variables, pruebas no paramétricas (Kruskal-Wallis y U de Mann-Whitney) y generación de las 7 visualizaciones.
+- `Proyecto_final_Peña_.pdf` — Informe técnico completo del proyecto (16 páginas).
 - `known_exploited_vulnerabilities.csv` — Dataset oficial de CISA KEV (corte al 27/11/2026; 1.808 registros y 12 columnas).
 - `grafico_1_altas_anio.png` … `grafico_7_cwes_ransomware.png` — Gráficos generados en el análisis.
 - `requirements.txt` — Dependencias de Python necesarias para reproducir el estudio.
