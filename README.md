@@ -59,4 +59,3 @@ jupyter notebook analisis_cisa_kev.ipynb
 ## Autora
 
 **Yamila Gisele Peña**  
-Técnica Universitaria en Tecnología de Programación — Universidad Provincial del Sudoeste (UPSO)
