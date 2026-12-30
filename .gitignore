@@ -1,0 +1,10 @@
+# Excluir informe en Word/PDF y copias de respaldo locales
+*.pdf
+*.docx
+~$*.docx
+_backup_*/
+
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+.venv/
